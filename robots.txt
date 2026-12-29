@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# TheInvisibleBoy remains noindex until its publication is explicitly approved.
