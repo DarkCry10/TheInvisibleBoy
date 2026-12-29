@@ -310,3 +310,17 @@ h2{font:500 clamp(36px,4.3vw,58px)/1.05 var(--serif);letter-spacing:-.035em;marg
 @media(max-width:1000px){.pdf-gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:760px){.official-identity-logos{grid-template-columns:1fr}.pdf-gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.pdf-gallery-grid{grid-template-columns:1fr}.official-logo-darkcry{grid-template-columns:110px 1fr}.pdf-gallery-card{min-height:135px}}
+
+
+/* Footer identity mark: official DarkCry 1.0 logo, optically centered */
+.site-footer-bottom{align-items:center}
+.footer-brand{min-width:0;align-items:center;gap:16px}
+.footer-brand-logo{
+  display:block;flex:0 0 76px;width:76px;height:56px;object-fit:contain;
+  padding:5px;background:#080d13;border:1px solid rgba(185,154,101,.32);
+  border-radius:3px;box-sizing:border-box;
+}
+.footer-brand>div{align-self:center}
+@media(max-width:480px){
+  .footer-brand-logo{flex-basis:66px;width:66px;height:50px}
+}
