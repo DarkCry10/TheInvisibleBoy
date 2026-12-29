@@ -9,9 +9,8 @@ Sitio previsto: https://darkcry10.github.io/TheInvisibleBoy/
 - Primera maqueta editorial y visual: versión 0.2.
 - Página en español.
 - Metadatos `noindex, nofollow` mientras el contenido y las imágenes se revisan.
-- Galería extendida con índice de las 42 imágenes únicas del PDF The Invisible Boy Collection (43 páginas; páginas 35 y 36 duplicadas), con enlaces directos a cada página del documento fuente.
-- El emblema de la colección se abre desde la página 1 del PDF y el logotipo oficial DarkCry 1.0 se muestra desde el archivo maestro del repositorio principal.
-- Las ilustraciones del PDF todavía se consultan en Dropbox; el índice no afirma que sus 42 archivos estén copiados localmente ni convertidos a WebP.
+- Galería visual extendida con 42 imágenes WebP optimizadas, incluidas en `assets/TheInvisibleBoy_42_imagenes_WebP.zip`. Se muestran después de la información biográfica, narrativa y discográfica; cada lámina conserva su título y descripción, ofrece ampliación en lightbox y no requiere abrir Dropbox.
+- El ZIP se descarga desde GitHub Pages al acercarse a la galería y se descomprime en el navegador; las imágenes se decodifican como WebP y se asignan a sus fichas con carga diferida.
 
 ## Criterio editorial
 
@@ -41,7 +40,7 @@ Los documentos fuente permanecen en Dropbox. Este repositorio contiene únicamen
 
 ## Estructura
 
-- `index.html`: contenido editorial, índice de 42 imágenes del PDF y biblioteca de portadas.
+- `index.html`: contenido editorial, galería local de 42 imágenes WebP y biblioteca de portadas.
 - `styles.css`: sistema visual responsive y galería.
 - `script.js`: menú móvil.
 - `assets/`: carpeta reservada para futuras copias locales optimizadas.
