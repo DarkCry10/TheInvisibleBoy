@@ -9,9 +9,9 @@ Sitio previsto: https://darkcry10.github.io/TheInvisibleBoy/
 - Primera maqueta editorial y visual: versión 0.2.
 - Página en español.
 - Metadatos `noindex, nofollow` mientras el contenido y las imágenes se revisan.
-- Galería conectada a las 13 imágenes de la carpeta visual I.B. de Dropbox. Cada tarjeta muestra una vista previa optimizada y enlaza al archivo fuente en Dropbox.
-- Las portadas oficiales se reutilizan desde el catálogo WebP del repositorio principal: https://github.com/DarkCry10/darkcry10.github.io
-- La descarga binaria de los JPG de Dropbox no estuvo disponible en este entorno; por ello, estos originales todavía no están almacenados físicamente en este repositorio. No se afirma que hayan sido comprimidos y subidos aquí.
+- Galería extendida con índice de las 42 imágenes únicas del PDF The Invisible Boy Collection (43 páginas; páginas 35 y 36 duplicadas), con enlaces directos a cada página del documento fuente.
+- El emblema de la colección se abre desde la página 1 del PDF y el logotipo oficial DarkCry 1.0 se muestra desde el archivo maestro del repositorio principal.
+- Las ilustraciones del PDF todavía se consultan en Dropbox; el índice no afirma que sus 42 archivos estén copiados localmente ni convertidos a WebP.
 
 ## Criterio editorial
 
@@ -41,16 +41,15 @@ Los documentos fuente permanecen en Dropbox. Este repositorio contiene únicamen
 
 ## Estructura
 
-- `index.html`: contenido editorial, 13 vistas de imágenes y biblioteca de portadas.
+- `index.html`: contenido editorial, índice de 42 imágenes del PDF y biblioteca de portadas.
 - `styles.css`: sistema visual responsive y galería.
 - `script.js`: menú móvil.
 - `assets/`: carpeta reservada para futuras copias locales optimizadas.
 
 ## Siguiente etapa
 
-1. Obtener los 13 JPG originales como archivos descargables o adjuntos.
-2. Conservar los JPG fuente y generar derivados WebP de calidad alta y miniaturas locales.
-3. Sustituir las vistas externas de Dropbox por las versiones WebP alojadas en este repositorio.
-4. Verificar nombres, cronología, créditos y asignación vocal con las fuentes.
-5. Revisar el certificado DDI formal y actualizar el bloque documental.
-6. Retirar `noindex, nofollow` solo cuando el sitio esté listo para publicarse e indexarse.
+1. Si se desea una galería completamente local, transferir los originales del PDF y generar derivados WebP optimizados.
+2. Verificar nombres y descripciones de las imágenes con la Biblia visual.
+3. Verificar cronología, créditos y asignación vocal con las fuentes.
+4. Revisar el certificado DDI formal y actualizar el bloque documental.
+5. Retirar `noindex, nofollow` solo cuando el sitio esté listo para publicarse e indexarse.
