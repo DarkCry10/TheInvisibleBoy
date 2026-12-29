@@ -25,25 +25,22 @@ Este índice registra qué función cumple cada material consultado durante la p
 
 ## Archivo visual incorporado a la maqueta
 
-La galería incorpora 13 vistas previas de imágenes de la carpeta Dropbox de I.B. Cada vista enlaza al archivo fuente mediante su página de vista previa.
+El índice extendido de la página registra las **42 imágenes únicas** de The Invisible Boy Collection.pdf (43 páginas; las páginas 35 y 36 contienen la misma ilustración). Conserva el orden de la colección y abre la página de origen correspondiente en Dropbox.
 
-- Estudios de poses y referencias del personaje.
-- Turnaround y proceso en cuaderno.
-- Escenas frente a la casa y la reja.
-- Dos estudios de retratos.
-- Lámina complementaria identificada por el nombre UUID.
-- Dos estudios botánicos / de objetos personales.
-- Dos estudios de I.B. sentado en el suelo.
+- Página 1: emblema oficial de la colección.
+- Página 2: logotipo DarkCry 1.0; la página utiliza el archivo maestro del logotipo publicado en el repositorio principal.
+- Páginas 3–8: portadas y retratos de I.B.
+- Páginas 9–34: secuencia de escenas narrativas y cinematográficas.
+- Páginas 35–39: ilustraciones tradicionales.
+- Páginas 40–43: fichas de objetos, expresiones, turnaround y diseño del personaje.
 
-Las portadas de The Invisible Boy, The Invisible Boy 2.0, los Pilares y proyectos relacionados se reutilizan desde el catálogo WebP del repositorio principal DarkCry10/darkcry10.github.io.
-
-**Limitación de transferencia:** el entorno no permitió descargar los bytes originales de Dropbox. Las vistas externas muestran las miniaturas optimizadas que sirve Dropbox; los archivos JPG originales no se han copiado ni recomprimido dentro de TheInvisibleBoy.
+**Alcance de la transferencia:** el índice y los enlaces están incorporados en TheInvisibleBoy. Las 42 ilustraciones se abren desde el PDF fuente; todavía no se han copiado como archivos WebP locales.
 
 ## Verificaciones pendientes
 
 - Contrastar la secuencia completa de edades y transiciones entre eras con la Biblia extensa.
 - Confirmar las asignaciones vocales en cada pista frente a sus cuestionarios técnicos individuales.
-- Transferir los JPG originales al repositorio y generar derivados WebP locales.
+- Transferir las ilustraciones del PDF al repositorio y generar derivados WebP locales.
 - Confirmar el contenido exacto de la lámina adicional cuyo nombre de archivo es un UUID.
 - Recibir el certificado DDI formal y verificar qué información puede mostrarse públicamente.
 
