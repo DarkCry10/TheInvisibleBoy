@@ -6,11 +6,12 @@ Sitio previsto: https://darkcry10.github.io/TheInvisibleBoy/
 
 ## Estado
 
-- Repositorio creado desde cero.
-- Primera maqueta editorial: versión 0.1.
+- Primera maqueta editorial y visual: versión 0.2.
 - Página en español.
-- Metadatos noindex/nofollow mientras el contenido y las imágenes se revisan.
-- Galería estructurada, pero las imágenes originales aún deben copiarse a este repositorio.
+- Metadatos `noindex, nofollow` mientras el contenido y las imágenes se revisan.
+- Galería conectada a las 13 imágenes de la carpeta visual I.B. de Dropbox. Cada tarjeta muestra una vista previa optimizada y enlaza al archivo fuente en Dropbox.
+- Las portadas oficiales se reutilizan desde el catálogo WebP del repositorio principal: https://github.com/DarkCry10/darkcry10.github.io
+- La descarga binaria de los JPG de Dropbox no estuvo disponible en este entorno; por ello, estos originales todavía no están almacenados físicamente en este repositorio. No se afirma que hayan sido comprimidos y subidos aquí.
 
 ## Criterio editorial
 
@@ -22,6 +23,7 @@ Sitio previsto: https://darkcry10.github.io/TheInvisibleBoy/
 6. No se publican letras completas ni materiales que el autor mantiene reservados.
 7. La página muestra el número de inscripción DDI 2026-A-14348 como número asignado. El certificado formal se añadirá solo después de recibirlo y revisar qué datos deben ocultarse.
 8. Nunca se publican RUT, comprobantes de pago, datos bancarios, códigos de solicitud ni documentos administrativos completos.
+9. Las vistas previas de Dropbox son enlaces externos; si una URL de vista previa cambia, se actualizará desde el archivo fuente.
 
 ## Fuentes de trabajo
 
@@ -33,21 +35,22 @@ Sitio previsto: https://darkcry10.github.io/TheInvisibleBoy/
 - CT The Invisible Boy 2.0 (The Dark Side of the Moon).docx
 - The Invisible Boy 2.0, The dark side of the moon.docx
 - Documentos de los cuatro Pilares, sub-eras, diarios y líneas alternativas.
+- Carpeta de imágenes de I.B. en Dropbox: 13 archivos JPG de referencia, retratos, escenas, poses y estudios de objetos.
 
 Los documentos fuente permanecen en Dropbox. Este repositorio contiene únicamente el material editorial seleccionado para publicación.
 
 ## Estructura
 
-- index.html: contenido editorial y navegación.
-- styles.css: sistema visual responsive.
-- script.js: menú móvil.
-- assets/: carpeta reservada para copias optimizadas de los originales.
+- `index.html`: contenido editorial, 13 vistas de imágenes y biblioteca de portadas.
+- `styles.css`: sistema visual responsive y galería.
+- `script.js`: menú móvil.
+- `assets/`: carpeta reservada para futuras copias locales optimizadas.
 
 ## Siguiente etapa
 
-1. Seleccionar las imágenes originales aprobadas para publicación.
-2. Copiarlas a assets/originales/ y generar derivados WebP.
-3. Reemplazar los seis espacios de galería de la maqueta.
+1. Obtener los 13 JPG originales como archivos descargables o adjuntos.
+2. Conservar los JPG fuente y generar derivados WebP de calidad alta y miniaturas locales.
+3. Sustituir las vistas externas de Dropbox por las versiones WebP alojadas en este repositorio.
 4. Verificar nombres, cronología, créditos y asignación vocal con las fuentes.
-5. Revisar el certificado DDI recibido y actualizar el bloque documental.
-6. Retirar noindex/nofollow solo cuando el sitio esté listo para publicarse e indexarse.
+5. Revisar el certificado DDI formal y actualizar el bloque documental.
+6. Retirar `noindex, nofollow` solo cuando el sitio esté listo para publicarse e indexarse.
