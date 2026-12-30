@@ -363,3 +363,16 @@ h2{font:500 clamp(36px,4.3vw,58px)/1.05 var(--serif);letter-spacing:-.035em;marg
 @media(max-width:1050px){.ib-art-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ib-art-thumb{height:300px}}
 @media(max-width:760px){.ib-archive-intro{grid-template-columns:1fr auto;gap:15px}.ib-archive-count{width:82px;height:82px}.ib-archive-count strong{font-size:32px}.ib-art-grid{gap:12px}.ib-art-thumb{height:250px}.ib-art-card figcaption{padding:14px}}
 @media(max-width:480px){.ib-archive-intro{grid-template-columns:1fr}.ib-archive-count{width:74px;height:74px}.ib-art-grid{grid-template-columns:1fr}.ib-art-thumb{height:auto;max-height:440px;min-height:260px}.ib-art-card figcaption strong{font-size:23px}}
+
+
+/* ===== DARKCRY LINKS · ESCUCHA EN SPOTIFY Y REDES OFICIALES ===== */
+.dc-listen{margin:26px auto 6px;padding:18px 14px 6px;border-top:1px solid rgba(190,204,229,.24);text-align:center;color:#eef1f7;font-family:inherit;background:#080d13}
+.dc-listen__kicker{margin:0 0 12px;color:#d8bd82;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;}
+.dc-listen__spotify{display:inline-block;padding:9px 20px;border:1px solid #d8bd82;border-radius:999px;background:#d8bd82;color:#111111 !important;font-size:.8rem;font-weight:700;text-decoration:none !important;text-transform:uppercase;letter-spacing:.12em;transition:opacity .18s ease,transform .18s ease}
+.dc-listen__spotify:hover{opacity:.85;transform:translateY(-1px)}
+.dc-listen__socials{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin:14px 0 0;padding:0;list-style:none}
+.dc-listen__socials li{margin:0;padding:0;list-style:none}
+.dc-listen__socials a{color:#9aa4ab !important;font-size:.74rem;text-decoration:none !important}
+.dc-listen__socials a:hover{color:#d8bd82 !important;text-decoration:underline !important}
+.dc-listen__hub{margin:12px 0 0;font-size:.7rem}
+.dc-listen__hub a{color:#d8bd82 !important;text-decoration:none !important}
