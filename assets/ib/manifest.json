@@ -1,0 +1,342 @@
+[
+  {
+    "page": 1,
+    "file": "ib-page-01.webp",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 45872,
+    "source_format": "png"
+  },
+  {
+    "page": 2,
+    "file": "ib-page-02.webp",
+    "width": 3082,
+    "height": 3082,
+    "bytes": 206310,
+    "source_format": "png"
+  },
+  {
+    "page": 3,
+    "file": "ib-page-03.webp",
+    "width": 3500,
+    "height": 3500,
+    "bytes": 714984,
+    "source_format": "png"
+  },
+  {
+    "page": 4,
+    "file": "ib-page-04.webp",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 601506,
+    "source_format": "jpeg"
+  },
+  {
+    "page": 5,
+    "file": "ib-page-05.webp",
+    "width": 639,
+    "height": 639,
+    "bytes": 122878,
+    "source_format": "png"
+  },
+  {
+    "page": 6,
+    "file": "ib-page-06.webp",
+    "width": 639,
+    "height": 639,
+    "bytes": 92030,
+    "source_format": "png"
+  },
+  {
+    "page": 7,
+    "file": "ib-page-07.webp",
+    "width": 639,
+    "height": 639,
+    "bytes": 37088,
+    "source_format": "png"
+  },
+  {
+    "page": 8,
+    "file": "ib-page-08.webp",
+    "width": 639,
+    "height": 639,
+    "bytes": 95186,
+    "source_format": "png"
+  },
+  {
+    "page": 9,
+    "file": "ib-page-09.webp",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 580304,
+    "source_format": "png"
+  },
+  {
+    "page": 10,
+    "file": "ib-page-10.webp",
+    "width": 1376,
+    "height": 768,
+    "bytes": 146708,
+    "source_format": "jpeg"
+  },
+  {
+    "page": 11,
+    "file": "ib-page-11.webp",
+    "width": 1376,
+    "height": 768,
+    "bytes": 259492,
+    "source_format": "jpeg"
+  },
+  {
+    "page": 12,
+    "file": "ib-page-12.webp",
+    "width": 1376,
+    "height": 768,
+    "bytes": 138932,
+    "source_format": "jpeg"
+  },
+  {
+    "page": 13,
+    "file": "ib-page-13.webp",
+    "width": 1376,
+    "height": 768,
+    "bytes": 126836,
+    "source_format": "jpeg"
+  },
+  {
+    "page": 14,
+    "file": "ib-page-14.webp",
+    "width": 1376,
+    "height": 768,
+    "bytes": 217018,
+    "source_format": "jpeg"
+  },
+  {
+    "page": 15,
+    "file": "ib-page-15.webp",
+    "width": 1006,
+    "height": 561,
+    "bytes": 73556,
+    "source_format": "png"
+  },
+  {
+    "page": 16,
+    "file": "ib-page-16.webp",
+    "width": 1006,
+    "height": 561,
+    "bytes": 70142,
+    "source_format": "png"
+  },
+  {
+    "page": 17,
+    "file": "ib-page-17.webp",
+    "width": 1006,
+    "height": 561,
+    "bytes": 109096,
+    "source_format": "png"
+  },
+  {
+    "page": 18,
+    "file": "ib-page-18.webp",
+    "width": 1006,
+    "height": 561,
+    "bytes": 111182,
+    "source_format": "png"
+  },
+  {
+    "page": 19,
+    "file": "ib-page-19.webp",
+    "width": 1006,
+    "height": 561,
+    "bytes": 148922,
+    "source_format": "png"
+  },
+  {
+    "page": 20,
+    "file": "ib-page-20.webp",
+    "width": 1006,
+    "height": 566,
+    "bytes": 138886,
+    "source_format": "png"
+  },
+  {
+    "page": 21,
+    "file": "ib-page-21.webp",
+    "width": 1006,
+    "height": 566,
+    "bytes": 121730,
+    "source_format": "png"
+  },
+  {
+    "page": 22,
+    "file": "ib-page-22.webp",
+    "width": 1006,
+    "height": 566,
+    "bytes": 133852,
+    "source_format": "png"
+  },
+  {
+    "page": 23,
+    "file": "ib-page-23.webp",
+    "width": 1006,
+    "height": 566,
+    "bytes": 109020,
+    "source_format": "png"
+  },
+  {
+    "page": 24,
+    "file": "ib-page-24.webp",
+    "width": 1006,
+    "height": 566,
+    "bytes": 126506,
+    "source_format": "png"
+  },
+  {
+    "page": 25,
+    "file": "ib-page-25.webp",
+    "width": 1006,
+    "height": 566,
+    "bytes": 151186,
+    "source_format": "png"
+  },
+  {
+    "page": 26,
+    "file": "ib-page-26.webp",
+    "width": 1006,
+    "height": 566,
+    "bytes": 175680,
+    "source_format": "png"
+  },
+  {
+    "page": 27,
+    "file": "ib-page-27.webp",
+    "width": 1006,
+    "height": 566,
+    "bytes": 128824,
+    "source_format": "png"
+  },
+  {
+    "page": 28,
+    "file": "ib-page-28.webp",
+    "width": 1006,
+    "height": 566,
+    "bytes": 116748,
+    "source_format": "png"
+  },
+  {
+    "page": 29,
+    "file": "ib-page-29.webp",
+    "width": 1006,
+    "height": 566,
+    "bytes": 117404,
+    "source_format": "png"
+  },
+  {
+    "page": 30,
+    "file": "ib-page-30.webp",
+    "width": 1006,
+    "height": 566,
+    "bytes": 136010,
+    "source_format": "png"
+  },
+  {
+    "page": 31,
+    "file": "ib-page-31.webp",
+    "width": 1006,
+    "height": 566,
+    "bytes": 112004,
+    "source_format": "png"
+  },
+  {
+    "page": 32,
+    "file": "ib-page-32.webp",
+    "width": 1006,
+    "height": 566,
+    "bytes": 142796,
+    "source_format": "png"
+  },
+  {
+    "page": 33,
+    "file": "ib-page-33.webp",
+    "width": 1006,
+    "height": 566,
+    "bytes": 102962,
+    "source_format": "png"
+  },
+  {
+    "page": 34,
+    "file": "ib-page-34.webp",
+    "width": 1006,
+    "height": 566,
+    "bytes": 127494,
+    "source_format": "png"
+  },
+  {
+    "page": 35,
+    "file": "ib-page-35.webp",
+    "width": 1752,
+    "height": 2336,
+    "bytes": 1359414,
+    "source_format": "png"
+  },
+  {
+    "page": 36,
+    "duplicate_of": 35
+  },
+  {
+    "page": 37,
+    "file": "ib-page-37.webp",
+    "width": 1752,
+    "height": 2336,
+    "bytes": 1243748,
+    "source_format": "png"
+  },
+  {
+    "page": 38,
+    "file": "ib-page-38.webp",
+    "width": 1752,
+    "height": 2336,
+    "bytes": 1451940,
+    "source_format": "png"
+  },
+  {
+    "page": 39,
+    "file": "ib-page-39.webp",
+    "width": 1752,
+    "height": 2336,
+    "bytes": 1425790,
+    "source_format": "png"
+  },
+  {
+    "page": 40,
+    "file": "ib-page-40.webp",
+    "width": 1752,
+    "height": 2336,
+    "bytes": 856722,
+    "source_format": "png"
+  },
+  {
+    "page": 41,
+    "file": "ib-page-41.webp",
+    "width": 1752,
+    "height": 2336,
+    "bytes": 959688,
+    "source_format": "png"
+  },
+  {
+    "page": 42,
+    "file": "ib-page-42.webp",
+    "width": 1752,
+    "height": 2336,
+    "bytes": 849326,
+    "source_format": "png"
+  },
+  {
+    "page": 43,
+    "file": "ib-page-43.webp",
+    "width": 1752,
+    "height": 2336,
+    "bytes": 720814,
+    "source_format": "png"
+  }
+]
