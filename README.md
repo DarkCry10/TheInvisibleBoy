@@ -2,15 +2,15 @@
 
 Archivo independiente de personaje para **Invisible Boy From DarkCry (I.B.)**.
 
-Sitio previsto: https://darkcry10.github.io/TheInvisibleBoy/
+Sitio publicado: https://darkcry10.github.io/TheInvisibleBoy/
 
 ## Estado
 
-- Primera maqueta editorial y visual: versión 0.2.
+- Archivo editorial y visual publicado: versión 0.2.
 - Página en español.
-- Metadatos `noindex, nofollow` mientras el contenido y las imágenes se revisan.
-- Galería visual extendida con 42 imágenes WebP optimizadas, incluidas en `assets/TheInvisibleBoy_42_imagenes_WebP.zip`. Se muestran después de la información biográfica, narrativa y discográfica; cada lámina conserva su título y descripción, ofrece ampliación en lightbox y no requiere abrir Dropbox.
-- El ZIP se descarga desde GitHub Pages al acercarse a la galería y se descomprime en el navegador; las imágenes se decodifican como WebP y se asignan a sus fichas con carga diferida.
+- Indexación habilitada: la página declara `index, follow, max-image-preview:large` y `robots.txt` permite el rastreo.
+- Galería visual extendida con 42 imágenes WebP, guardadas como archivos individuales en `assets/ib/` (una por lámina, `ib-page-NN.webp`). Se muestran después de la información biográfica, narrativa y discográfica; cada lámina conserva su título y descripción, ofrece ampliación en lightbox y no requiere abrir Dropbox.
+- La cuadrícula carga miniaturas WebP de unos 600 px de lado mayor (`assets/ib/thumbs/`) con carga diferida (`loading="lazy"`), `width`/`height` y texto alternativo. La imagen completa solo se descarga al abrir el lightbox. La galería ya no depende de un ZIP ni de bibliotecas externas.
 
 ## Criterio editorial
 
@@ -40,15 +40,16 @@ Los documentos fuente permanecen en Dropbox. Este repositorio contiene únicamen
 
 ## Estructura
 
-- `index.html`: contenido editorial, galería local de 42 imágenes WebP y biblioteca de portadas.
+- `index.html`: contenido editorial, galería local de 42 imágenes WebP, lightbox y biblioteca de portadas.
 - `styles.css`: sistema visual responsive y galería.
 - `script.js`: menú móvil.
-- `assets/`: carpeta reservada para futuras copias locales optimizadas.
+- `assets/ib/`: las 42 ilustraciones WebP en tamaño completo (`ib-page-01.webp` … `ib-page-43.webp`; la página 36 es duplicado de la 35 y no tiene archivo propio) y `manifest.json` con página, dimensiones, peso y formato de origen.
+- `assets/ib/thumbs/`: miniaturas WebP (lado mayor ≈ 600 px, calidad 75) usadas por la cuadrícula.
+- `assets/README.md`: inventario y reglas de los recursos visuales.
+- `SOURCES.md`: índice de fuentes editoriales.
 
 ## Siguiente etapa
 
-1. Si se desea una galería completamente local, transferir los originales del PDF y generar derivados WebP optimizados.
-2. Verificar nombres y descripciones de las imágenes con la Biblia visual.
-3. Verificar cronología, créditos y asignación vocal con las fuentes.
-4. Revisar el certificado DDI formal y actualizar el bloque documental.
-5. Retirar `noindex, nofollow` solo cuando el sitio esté listo para publicarse e indexarse.
+1. Verificar nombres y descripciones de las imágenes con la Biblia visual.
+2. Verificar cronología, créditos y asignación vocal con las fuentes.
+3. Revisar el certificado DDI formal y actualizar el bloque documental.
