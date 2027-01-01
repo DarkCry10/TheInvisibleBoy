@@ -23,9 +23,9 @@ Este índice registra qué función cumple cada material consultado durante la p
 - **Un cuento carmesí de Grecia**: rama alternativa asociada al Middle Space; se debe mantener separada de la cronología principal.
 - **The Ice Throne** y **An Oxbow Made, from Me**: rutas adultas A y B, respectivamente.
 
-## Archivo visual incorporado a la maqueta
+## Archivo visual incorporado a la página
 
-El índice extendido de la página registra las **42 imágenes únicas** de The Invisible Boy Collection.pdf (43 páginas; las páginas 35 y 36 contienen la misma ilustración). Conserva el orden de la colección y abre la página de origen correspondiente en Dropbox.
+La galería extendida de la página muestra las **42 imágenes únicas** de The Invisible Boy Collection.pdf (43 páginas; las páginas 35 y 36 contienen la misma ilustración). Conserva el orden de la colección y permite ampliar cada lámina en un lightbox.
 
 - Página 1: emblema oficial de la colección.
 - Página 2: logotipo DarkCry 1.0; la página utiliza el archivo maestro del logotipo publicado en el repositorio principal.
@@ -34,13 +34,12 @@ El índice extendido de la página registra las **42 imágenes únicas** de The 
 - Páginas 35–39: ilustraciones tradicionales.
 - Páginas 40–43: fichas de objetos, expresiones, turnaround y diseño del personaje.
 
-**Alcance de la transferencia:** el índice y los enlaces están incorporados en TheInvisibleBoy. Las 42 ilustraciones se abren desde el PDF fuente; todavía no se han copiado como archivos WebP locales.
+**Alcance de la transferencia:** las 42 ilustraciones están alojadas en este repositorio como archivos WebP individuales en `assets/ib/` (`ib-page-NN.webp`, con `manifest.json`). La cuadrícula usa miniaturas de `assets/ib/thumbs/` y el lightbox carga la imagen completa. Ya no se usa el paquete ZIP ni Dropbox para mostrarlas.
 
 ## Verificaciones pendientes
 
 - Contrastar la secuencia completa de edades y transiciones entre eras con la Biblia extensa.
 - Confirmar las asignaciones vocales en cada pista frente a sus cuestionarios técnicos individuales.
-- Transferir las ilustraciones del PDF al repositorio y generar derivados WebP locales.
 - Confirmar el contenido exacto de la lámina adicional cuyo nombre de archivo es un UUID.
 - Recibir el certificado DDI formal y verificar qué información puede mostrarse públicamente.
 
